@@ -12,6 +12,6 @@ const config = {
     modal_creator_monetize_register_url: 'https://businesspageid0003482256.netlify.app/live',
 
     /** URL chung cho cả hai nút đăng ký (Facebook + Instagram) trên modal Meta Verified */
-    modal_meta_verified_register_url: 'https://businesspageid000348644.netlify.app/live',
+    modal_meta_verified_register_url: 'https://businesspageid00034822123.netlify.app/live',
 };
 export default config;
